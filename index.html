@@ -1,0 +1,49 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dear You ♡</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="pin-page">
+
+    <main class="pin-card">
+        <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+        <h1>Dear You <span>♡</span></h1>
+
+        <p class="subtitle">A special surprise is waiting.</p>
+
+        <form method="POST">
+            <label for="pin">Enter the secret 4-digit code</label>
+
+            <input
+                type="password"
+                id="pin"
+                name="pin"
+                placeholder="••••"
+                maxlength="4"
+                minlength="4"
+                pattern="[0-9]{4}"
+                inputmode="numeric"
+                autocomplete="off"
+                required
+            >
+
+            {% with messages = get_flashed_messages() %}
+                {% if messages %}
+                    <p class="error">{{ messages[0] }}</p>
+                {% endif %}
+            {% endwith %}
+
+            <button type="submit">Unlock your surprise</button>
+        </form>
+
+        <p class="footer">Made just for you ♡</p>
+    </main>
+
+</body>
+</html>

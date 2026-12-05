@@ -1,0 +1,233 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: radial-gradient(circle at top, #352039, #100d16 65%);
+    color: #f4e9f5;
+    min-height: 100vh;
+}
+
+.pin-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.pin-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 55px 35px;
+    text-align: center;
+    background: rgba(45, 29, 49, 0.85);
+    border: 1px solid #68476c;
+    border-radius: 22px;
+    box-shadow: 0 15px 60px #0008;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 {
+    font-size: 42px;
+    margin: 18px 0;
+}
+
+h1 span {
+    color: #e5a5d9;
+}
+
+.eyebrow {
+    color: #d6a5d2;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.subtitle {
+    color: #c8b5cb;
+    margin: 18px 0 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 12px;
+    color: #e8d9e9;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #795b7e;
+    border-radius: 10px;
+    background: #1c1421;
+    color: white;
+    text-align: center;
+    font-size: 22px;
+    letter-spacing: 10px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 25px;
+    margin-top: 20px;
+    background: linear-gradient(120deg, #b77aaa, #d99acb);
+    color: #241528;
+    font-weight: 600;
+}
+
+.pin-card button {
+    width: 100%;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #a995ad;
+    font-size: 13px;
+}
+
+.error {
+    color: #ffaaaa;
+    margin-top: 12px;
+}
+
+.birthday-page {
+    padding: 45px 20px;
+}
+
+.birthday-container {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.welcome {
+    padding: 55px 15px;
+}
+
+.welcome h1 {
+    font-size: clamp(38px, 7vw, 65px);
+}
+
+.sparkles {
+    color: #e7b4df;
+    font-size: 27px;
+    margin-top: 25px;
+}
+
+.gift-section {
+    padding: 35px;
+    margin: 15px auto 45px;
+}
+
+.gift-button {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    background: transparent;
+    color: #f3d8ef;
+    font-size: 16px;
+}
+
+.gift-box {
+    width: 90px;
+    height: 75px;
+    position: relative;
+    display: block;
+    background: #a76a9b;
+    border-radius: 5px;
+}
+
+.gift-ribbon {
+    position: absolute;
+    background: #f1c4e7;
+    width: 15px;
+    height: 75px;
+    left: 38px;
+}
+
+.gift-lid {
+    position: absolute;
+    width: 108px;
+    height: 17px;
+    left: -9px;
+    top: -12px;
+    background: #d39ac9;
+    border-radius: 5px;
+}
+
+.gift-bow {
+    position: absolute;
+    width: 30px;
+    height: 20px;
+    left: 30px;
+    top: -29px;
+    border: 5px solid #f1c4e7;
+    border-radius: 50%;
+}
+
+.letter-section {
+    margin: 40px auto;
+}
+
+.letter-card {
+    background: #211727;
+    border: 1px solid #634666;
+    border-radius: 20px;
+    padding: 45px;
+    text-align: left;
+    box-shadow: 0 15px 50px #0006;
+}
+
+.birthday-letter-title {
+    text-align: center;
+    color: #efc4e5;
+    font-size: 26px;
+    margin-bottom: 35px;
+}
+
+.personal-letter p {
+    color: #e0d0e2;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.final-wish {
+    text-align: center;
+    border-top: 1px solid #624768;
+    margin-top: 35px;
+    padding-top: 30px;
+    color: #e8b9df;
+}
+
+.final-wish h3 {
+    margin: 15px 0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+footer {
+    color: #a995ad;
+    padding: 30px;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .letter-card {
+        padding: 25px 20px;
+    }
+}
+
